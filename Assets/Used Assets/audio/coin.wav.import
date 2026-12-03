@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://co3atcpgxil2o"
-path="res://.godot/imported/coin.wav-b90558d353c1f74a08aa0d5157046157.sample"
+path="res://.godot/imported/coin.wav-f03b63410bc9845b6ffaac9c3c6c9a1a.sample"
 
 [deps]
 
-source_file="res://Assets/brackeys_platformer_assets/sounds/coin.wav"
-dest_files=["res://.godot/imported/coin.wav-b90558d353c1f74a08aa0d5157046157.sample"]
+source_file="res://Assets/Used Assets/audio/coin.wav"
+dest_files=["res://.godot/imported/coin.wav-f03b63410bc9845b6ffaac9c3c6c9a1a.sample"]
 
 [params]
 
